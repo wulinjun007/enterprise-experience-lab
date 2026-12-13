@@ -33,3 +33,47 @@ function renderRepos(data){
  })
 }
 fetch('repos-data.json').then(response=>{if(!response.ok)throw new Error('HTTP '+response.status);return response.json()}).then(renderRepos).catch(()=>{repoList.textContent='工具研究数据暂不可用。请通过本地 HTTP 服务打开页面，并确认 repos-data.json 与页面位于同一目录。'});
+
+// The following is a textual, interactive view of the fictional sample, not a real case record.
+const blueprintData={
+ submit:{title:'提交申请',fact:'样本写明客户在线提交并收到工单号；是否已有完整字段、谁可访问以及后续流转仍需核实。',next:'下一步：检查实际工单字段和接收记录。'},
+ repeat:{title:'重复索取',fact:'样本写明两天后客服要求客户再次提供序列号；该问题的发生频次和原因尚无可靠数据。',next:'下一步：核查原始工单、字段可见性和重复索取频次。'},
+ handoff:{title:'电话确认',fact:'样本写明工程师电话确认后未同步客服；尚不知道是工具、权限还是流程责任造成的。',next:'下一步：访谈两个角色并核对交接日志及权限。'},
+ followup:{title:'再次询问',fact:'样本写明客户再次来电时客服无法告知进度；不能仅凭单个虚构案例估计整体影响。',next:'下一步：记录客户获知进度的比例、耗时和员工负担。'}
+};
+const blueprintInsight=document.querySelector('#blueprint-insight');
+document.querySelectorAll('.bp-step').forEach(button=>button.addEventListener('click',()=>{
+ const data=blueprintData[button.dataset.bp];if(!data||!blueprintInsight)return;
+ document.querySelectorAll('.bp-step').forEach(item=>{const selected=item===button;item.classList.toggle('active',selected);item.setAttribute('aria-pressed',String(selected))});
+ const title=document.createElement('strong');title.textContent=data.title;
+ const fact=document.createElement('p');fact.textContent=data.fact;
+ const next=document.createElement('span');next.textContent=data.next;
+ blueprintInsight.replaceChildren(title,fact,next);
+ if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)blueprintInsight.animate([{opacity:.55,transform:'translateY(4px)'},{opacity:1,transform:'translateY(0)'}],{duration:150,easing:'ease-out'});
+}));
+
+// Playback is opt-in and does not make model calls. Reduced-motion users advance manually.
+const flowPlay=document.querySelector('#flow-play');
+const flowPlayStatus=document.querySelector('#flow-play-status');
+let flowTimer=null;let flowStep=-1;
+const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+function updatePlayStep(){
+ const nodes=Array.from(document.querySelectorAll('#flow-track .flow-node'));
+ if(!nodes.length)return;
+ flowStep=(flowStep+1)%nodes.length;
+ nodes.forEach((node,i)=>node.classList.toggle('is-playing',i===flowStep));
+ flowPlayStatus.textContent='第 '+(flowStep+1)+' / '+nodes.length+' 步：'+nodes[flowStep].querySelector('strong').textContent;
+ if(flowStep===nodes.length-1&&flowTimer){clearInterval(flowTimer);flowTimer=null;flowPlay.textContent='▶ 重新演示'}
+}
+function resetPlayback(){if(flowTimer)clearInterval(flowTimer);flowTimer=null;flowStep=-1;document.querySelectorAll('#flow-track .flow-node').forEach(node=>node.classList.remove('is-playing'));if(flowPlay){flowPlay.textContent=reduceMotion.matches?'下一步':'▶ 逐步演示';flowPlayStatus.textContent=reduceMotion.matches?'已开启减少动态效果，点击逐步查看':'从第一步开始，逐步查看此路径'}}
+if(flowPlay){
+ if(reduceMotion.matches){flowPlay.textContent='下一步';flowPlayStatus.textContent='已开启减少动态效果，点击逐步查看'}
+ flowPlay.addEventListener('click',()=>{
+  if(reduceMotion.matches){updatePlayStep();return}
+  if(flowTimer){clearInterval(flowTimer);flowTimer=null;flowPlay.textContent='▶ 继续演示';return}
+  if(flowStep>=4)flowStep=-1;
+  updatePlayStep();flowPlay.textContent='Ⅱ 暂停演示';
+  flowTimer=setInterval(updatePlayStep,1500);
+ });
+ document.querySelectorAll('[data-flow]').forEach(button=>button.addEventListener('click',resetPlayback));
+}
