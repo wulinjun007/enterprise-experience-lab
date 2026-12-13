@@ -1,0 +1,5 @@
+{
+  "model": "qwen2.5-coder:7b",
+  "elapsed_seconds": 150.02,
+  "error": "timed out"
+}

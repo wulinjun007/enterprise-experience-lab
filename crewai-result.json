@@ -1,0 +1,4 @@
+{
+  "elapsed_seconds": 90.39,
+  "error": "litellm.Timeout: Ollama_chatException - litellm.Timeout: Connection timed out after 90.0 seconds."
+}
