@@ -1,0 +1,817 @@
+{
+  "url": "https://wulinjun007.github.io/enterprise-experience-lab/",
+  "measurementTime": "2026-12-15T16:55:19.138Z",
+  "browser": "Chrome installed, Playwright headless, viewport 1440x900 device scale 1",
+  "method": "Five fresh browser contexts followed by one warm context with priming and five repeat navigations. load plus 2.5s observe LCP. No network or CPU throttling. Not fully cold OS or CDN caches.",
+  "errors": [],
+  "runs": [
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 1580.800000011921,
+        "load": 3786.4000000059605,
+        "responseStart": 1063.9000000059605,
+        "transferSize": 9086,
+        "encodedBodySize": 8786,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 1588,
+          "size": 54412,
+          "url": null,
+          "tag": "H1"
+        },
+        {
+          "time": 3796,
+          "size": 242880,
+          "url": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/styles.css",
+          "type": "link",
+          "duration": 292.90000000596046,
+          "transferSize": 6032,
+          "encodedBodySize": 5732,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/app.js",
+          "type": "script",
+          "duration": 406.79999999701977,
+          "transferSize": 4133,
+          "encodedBodySize": 3833,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "type": "img",
+          "duration": 2614,
+          "transferSize": 1720331,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 514.3000000119209,
+          "transferSize": 59509,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story.mp4",
+          "type": "video",
+          "duration": 719,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-workshop.png",
+          "type": "img",
+          "duration": 4273.0999999940395,
+          "transferSize": 2016331,
+          "encodedBodySize": 2016031,
+          "decodedBodySize": 2016031
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/repos-data.json",
+          "type": "fetch",
+          "duration": 4527.9000000059605,
+          "transferSize": 8573,
+          "encodedBodySize": 8273,
+          "decodedBodySize": 36296
+        },
+        {
+          "name": "https://wulinjun007.github.io/favicon.ico",
+          "type": "other",
+          "duration": 2319.7999999970198,
+          "transferSize": 5554,
+          "encodedBodySize": 5254,
+          "decodedBodySize": 9379
+        }
+      ],
+      "kind": "cold-new-context",
+      "iteration": 1,
+      "http_status": 200,
+      "wall_ms": 6299
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 2676.3999999910593,
+        "load": 2972.5999999940395,
+        "responseStart": 1264.5999999940395,
+        "transferSize": 9086,
+        "encodedBodySize": 8786,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 2692,
+          "size": 54412,
+          "url": null,
+          "tag": "H1"
+        },
+        {
+          "time": 3000,
+          "size": 242880,
+          "url": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/styles.css",
+          "type": "link",
+          "duration": 1330.5999999940395,
+          "transferSize": 6032,
+          "encodedBodySize": 5732,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/app.js",
+          "type": "script",
+          "duration": 408.79999999701977,
+          "transferSize": 4133,
+          "encodedBodySize": 3833,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 854.4000000059605,
+          "transferSize": 59509,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "type": "img",
+          "duration": 1703.7000000029802,
+          "transferSize": 1720331,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story.mp4",
+          "type": "video",
+          "duration": 854.2999999970198,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-workshop.png",
+          "type": "img",
+          "duration": 1095.2999999970198,
+          "transferSize": 2016331,
+          "encodedBodySize": 2016031,
+          "decodedBodySize": 2016031
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/repos-data.json",
+          "type": "fetch",
+          "duration": 318,
+          "transferSize": 8573,
+          "encodedBodySize": 8273,
+          "decodedBodySize": 36296
+        }
+      ],
+      "kind": "cold-new-context",
+      "iteration": 2,
+      "http_status": 200,
+      "wall_ms": 5483
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 1455.5,
+        "load": 2695.2999999970198,
+        "responseStart": 723.2999999970198,
+        "transferSize": 9086,
+        "encodedBodySize": 8786,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 1468,
+          "size": 54412,
+          "url": null,
+          "tag": "H1"
+        },
+        {
+          "time": 2712,
+          "size": 242880,
+          "url": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/styles.css",
+          "type": "link",
+          "duration": 379.90000000596046,
+          "transferSize": 6032,
+          "encodedBodySize": 5732,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/app.js",
+          "type": "script",
+          "duration": 281.29999999701977,
+          "transferSize": 4133,
+          "encodedBodySize": 3833,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 531,
+          "transferSize": 59509,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "type": "img",
+          "duration": 1691,
+          "transferSize": 1720331,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story.mp4",
+          "type": "video",
+          "duration": 774.4000000059605,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-workshop.png",
+          "type": "img",
+          "duration": 2112.5999999940395,
+          "transferSize": 2016331,
+          "encodedBodySize": 2016031,
+          "decodedBodySize": 2016031
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/repos-data.json",
+          "type": "fetch",
+          "duration": 1240.5,
+          "transferSize": 8573,
+          "encodedBodySize": 8273,
+          "decodedBodySize": 36296
+        }
+      ],
+      "kind": "cold-new-context",
+      "iteration": 3,
+      "http_status": 200,
+      "wall_ms": 5204
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 3134.2999999970198,
+        "load": 7792.699999988079,
+        "responseStart": 1637,
+        "transferSize": 9086,
+        "encodedBodySize": 8786,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 2096,
+          "size": 54412,
+          "url": null,
+          "tag": "H1"
+        },
+        {
+          "time": 7800,
+          "size": 242880,
+          "url": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/styles.css",
+          "type": "link",
+          "duration": 320.80000001192093,
+          "transferSize": 6032,
+          "encodedBodySize": 5732,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/app.js",
+          "type": "script",
+          "duration": 1446.2000000029802,
+          "transferSize": 4133,
+          "encodedBodySize": 3833,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 434.29999999701977,
+          "transferSize": 59509,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "type": "img",
+          "duration": 6105.29999999702,
+          "transferSize": 1720331,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story.mp4",
+          "type": "video",
+          "duration": 630.7999999970198,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0
+        }
+      ],
+      "kind": "cold-new-context",
+      "iteration": 4,
+      "http_status": 200,
+      "wall_ms": 10300
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 1584.7999999970198,
+        "load": 3388.7000000029802,
+        "responseStart": 975.4000000059605,
+        "transferSize": 9086,
+        "encodedBodySize": 8786,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 1600,
+          "size": 54412,
+          "url": null,
+          "tag": "H1"
+        },
+        {
+          "time": 3396,
+          "size": 242880,
+          "url": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/styles.css",
+          "type": "link",
+          "duration": 462.20000000298023,
+          "transferSize": 6032,
+          "encodedBodySize": 5732,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/app.js",
+          "type": "script",
+          "duration": 462.40000000596046,
+          "transferSize": 4133,
+          "encodedBodySize": 3833,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 1306.2000000029802,
+          "transferSize": 59509,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "type": "img",
+          "duration": 2341.4000000059605,
+          "transferSize": 1720331,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story.mp4",
+          "type": "video",
+          "duration": 736.6999999880791,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-workshop.png",
+          "type": "img",
+          "duration": 3514.4000000059605,
+          "transferSize": 2016331,
+          "encodedBodySize": 2016031,
+          "decodedBodySize": 2016031
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/repos-data.json",
+          "type": "fetch",
+          "duration": 1805.2000000029802,
+          "transferSize": 8573,
+          "encodedBodySize": 8273,
+          "decodedBodySize": 36296
+        }
+      ],
+      "kind": "cold-new-context",
+      "iteration": 5,
+      "http_status": 200,
+      "wall_ms": 5903
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 91.40000000596046,
+        "load": 3288.1000000089407,
+        "responseStart": 1.5,
+        "transferSize": 0,
+        "encodedBodySize": 8786,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 136,
+          "size": 242880,
+          "url": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/styles.css",
+          "type": "link",
+          "duration": 0.6000000089406967,
+          "transferSize": 0,
+          "encodedBodySize": 5732,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 1.7000000029802322,
+          "transferSize": 0,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "type": "img",
+          "duration": 1.5,
+          "transferSize": 0,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/app.js",
+          "type": "script",
+          "duration": 0.7000000029802322,
+          "transferSize": 0,
+          "encodedBodySize": 3833,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story.mp4",
+          "type": "video",
+          "duration": 2836.5999999940395,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/repos-data.json",
+          "type": "fetch",
+          "duration": 0.6000000089406967,
+          "transferSize": 0,
+          "encodedBodySize": 8273,
+          "decodedBodySize": 36296
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-workshop.png",
+          "type": "img",
+          "duration": 3175.9000000059605,
+          "transferSize": 994595,
+          "encodedBodySize": 994295,
+          "decodedBodySize": 994295
+        }
+      ],
+      "kind": "warm-same-context",
+      "iteration": 1,
+      "http_status": 200,
+      "wall_ms": 5802
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 122.20000000298023,
+        "load": 3349.7000000029802,
+        "responseStart": 1.2000000029802322,
+        "transferSize": 0,
+        "encodedBodySize": 8786,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 224,
+          "size": 242880,
+          "url": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/styles.css",
+          "type": "link",
+          "duration": 1.3999999910593033,
+          "transferSize": 0,
+          "encodedBodySize": 5732,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 5,
+          "transferSize": 0,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "type": "img",
+          "duration": 4,
+          "transferSize": 0,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/app.js",
+          "type": "script",
+          "duration": 1.9000000059604645,
+          "transferSize": 0,
+          "encodedBodySize": 3833,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story.mp4",
+          "type": "video",
+          "duration": 4022.800000011921,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/repos-data.json",
+          "type": "fetch",
+          "duration": 0.6000000089406967,
+          "transferSize": 0,
+          "encodedBodySize": 8273,
+          "decodedBodySize": 36296
+        }
+      ],
+      "kind": "warm-same-context",
+      "iteration": 2,
+      "http_status": 200,
+      "wall_ms": 5876
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 102.6000000089407,
+        "load": 3335.300000011921,
+        "responseStart": 0.800000011920929,
+        "transferSize": 0,
+        "encodedBodySize": 8786,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 188,
+          "size": 242880,
+          "url": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/styles.css",
+          "type": "link",
+          "duration": 1,
+          "transferSize": 0,
+          "encodedBodySize": 5732,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "type": "img",
+          "duration": 8.5,
+          "transferSize": 0,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/app.js",
+          "type": "script",
+          "duration": 1.4000000059604645,
+          "transferSize": 0,
+          "encodedBodySize": 3833,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 9.199999988079071,
+          "transferSize": 0,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story.mp4",
+          "type": "video",
+          "duration": 4050.0999999940395,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/repos-data.json",
+          "type": "fetch",
+          "duration": 0.6000000089406967,
+          "transferSize": 0,
+          "encodedBodySize": 8273,
+          "decodedBodySize": 36296
+        }
+      ],
+      "kind": "warm-same-context",
+      "iteration": 3,
+      "http_status": 200,
+      "wall_ms": 5857
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 11.900000005960464,
+        "load": 3244.5,
+        "responseStart": 0.7000000029802322,
+        "transferSize": 0,
+        "encodedBodySize": 8786,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 176,
+          "size": 242880,
+          "url": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/styles.css",
+          "type": "link",
+          "duration": 1,
+          "transferSize": 0,
+          "encodedBodySize": 5732,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "type": "img",
+          "duration": 3.2000000029802322,
+          "transferSize": 0,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 3.7999999970197678,
+          "transferSize": 0,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/app.js",
+          "type": "script",
+          "duration": 1.2000000029802322,
+          "transferSize": 0,
+          "encodedBodySize": 3833,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story.mp4",
+          "type": "video",
+          "duration": 4202.100000008941,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/repos-data.json",
+          "type": "fetch",
+          "duration": 0.29999999701976776,
+          "transferSize": 0,
+          "encodedBodySize": 8273,
+          "decodedBodySize": 36296
+        }
+      ],
+      "kind": "warm-same-context",
+      "iteration": 4,
+      "http_status": 200,
+      "wall_ms": 5758
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 14.299999997019768,
+        "load": 3568.7999999970198,
+        "responseStart": 0.8999999910593033,
+        "transferSize": 0,
+        "encodedBodySize": 8786,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 140,
+          "size": 242880,
+          "url": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/styles.css",
+          "type": "link",
+          "duration": 0.5,
+          "transferSize": 0,
+          "encodedBodySize": 5732,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/experience-hero.png",
+          "type": "img",
+          "duration": 1.7000000029802322,
+          "transferSize": 0,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 2.7000000029802322,
+          "transferSize": 0,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/app.js",
+          "type": "script",
+          "duration": 0.6000000089406967,
+          "transferSize": 0,
+          "encodedBodySize": 3833,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-story.mp4",
+          "type": "video",
+          "duration": 1416.5,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/repos-data.json",
+          "type": "fetch",
+          "duration": 0.5,
+          "transferSize": 0,
+          "encodedBodySize": 8273,
+          "decodedBodySize": 36296
+        },
+        {
+          "name": "https://wulinjun007.github.io/enterprise-experience-lab/assets/service-workshop.png",
+          "type": "img",
+          "duration": 3464.7999999970198,
+          "transferSize": 773929,
+          "encodedBodySize": 773629,
+          "decodedBodySize": 2016031
+        }
+      ],
+      "kind": "warm-same-context",
+      "iteration": 5,
+      "http_status": 200,
+      "wall_ms": 6083
+    }
+  ]
+}

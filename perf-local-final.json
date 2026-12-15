@@ -1,0 +1,811 @@
+{
+  "url": "http://127.0.0.1:8766/",
+  "measurementTime": "2026-12-13T09:42:28.033Z",
+  "browser": "Chrome installed, Playwright headless, viewport 1440x900 device scale 1",
+  "method": "Five fresh browser contexts followed by one warm context with priming and five repeat navigations. load plus 2.5s observe LCP. No network or CPU throttling. Not fully cold OS or CDN caches.",
+  "errors": [],
+  "runs": [
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 41.70000000298023,
+        "load": 322.30000000447035,
+        "responseStart": 6.9000000059604645,
+        "transferSize": 22655,
+        "encodedBodySize": 22355,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 312,
+          "size": 242880,
+          "url": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8766/styles.css",
+          "type": "link",
+          "duration": 8.200000002980232,
+          "transferSize": 21548,
+          "encodedBodySize": 21248,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 8.299999997019768,
+          "transferSize": 59509,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "type": "img",
+          "duration": 11.799999997019768,
+          "transferSize": 1720331,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "http://127.0.0.1:8766/app.js",
+          "type": "script",
+          "duration": 9,
+          "transferSize": 9664,
+          "encodedBodySize": 9364,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "http://127.0.0.1:8766/repos-data.json",
+          "type": "fetch",
+          "duration": 4.700000002980232,
+          "transferSize": 36596,
+          "encodedBodySize": 36296,
+          "decodedBodySize": 36296
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-workshop.png",
+          "type": "img",
+          "duration": 16.900000005960464,
+          "transferSize": 2016331,
+          "encodedBodySize": 2016031,
+          "decodedBodySize": 2016031
+        },
+        {
+          "name": "http://127.0.0.1:8766/favicon.ico",
+          "type": "other",
+          "duration": 4.200000002980232,
+          "transferSize": 760,
+          "encodedBodySize": 460,
+          "decodedBodySize": 460
+        }
+      ],
+      "kind": "cold-new-context",
+      "iteration": 1,
+      "http_status": 200,
+      "wall_ms": 2852
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 122.70000000298023,
+        "load": 144.80000000447035,
+        "responseStart": 4,
+        "transferSize": 22655,
+        "encodedBodySize": 22355,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 168,
+          "size": 54412,
+          "url": null,
+          "tag": "H1"
+        },
+        {
+          "time": 176,
+          "size": 242880,
+          "url": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8766/styles.css",
+          "type": "link",
+          "duration": 8.100000001490116,
+          "transferSize": 21548,
+          "encodedBodySize": 21248,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 7.799999997019768,
+          "transferSize": 59509,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "type": "img",
+          "duration": 15.299999997019768,
+          "transferSize": 1720331,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "http://127.0.0.1:8766/app.js",
+          "type": "script",
+          "duration": 8.299999997019768,
+          "transferSize": 9664,
+          "encodedBodySize": 9364,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-workshop.png",
+          "type": "img",
+          "duration": 16.299999997019768,
+          "transferSize": 2016331,
+          "encodedBodySize": 2016031,
+          "decodedBodySize": 2016031
+        },
+        {
+          "name": "http://127.0.0.1:8766/repos-data.json",
+          "type": "fetch",
+          "duration": 7.699999995529652,
+          "transferSize": 36596,
+          "encodedBodySize": 36296,
+          "decodedBodySize": 36296
+        }
+      ],
+      "kind": "cold-new-context",
+      "iteration": 2,
+      "http_status": 200,
+      "wall_ms": 2676
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 117.29999999701977,
+        "load": 141.19999999552965,
+        "responseStart": 10.600000001490116,
+        "transferSize": 22655,
+        "encodedBodySize": 22355,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 148,
+          "size": 54412,
+          "url": null,
+          "tag": "H1"
+        },
+        {
+          "time": 168,
+          "size": 242880,
+          "url": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8766/styles.css",
+          "type": "link",
+          "duration": 5.100000001490116,
+          "transferSize": 21548,
+          "encodedBodySize": 21248,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "type": "img",
+          "duration": 14.100000001490116,
+          "transferSize": 1720331,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "http://127.0.0.1:8766/app.js",
+          "type": "script",
+          "duration": 7.800000004470348,
+          "transferSize": 9664,
+          "encodedBodySize": 9364,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 6.799999997019768,
+          "transferSize": 59509,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-workshop.png",
+          "type": "img",
+          "duration": 5.299999997019768,
+          "transferSize": 2016331,
+          "encodedBodySize": 2016031,
+          "decodedBodySize": 2016031
+        },
+        {
+          "name": "http://127.0.0.1:8766/repos-data.json",
+          "type": "fetch",
+          "duration": 4.5999999940395355,
+          "transferSize": 36596,
+          "encodedBodySize": 36296,
+          "decodedBodySize": 36296
+        }
+      ],
+      "kind": "cold-new-context",
+      "iteration": 3,
+      "http_status": 200,
+      "wall_ms": 2661
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 93.80000000447035,
+        "load": 141.30000000447035,
+        "responseStart": 1.4000000059604645,
+        "transferSize": 22655,
+        "encodedBodySize": 22355,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 144,
+          "size": 54412,
+          "url": null,
+          "tag": "H1"
+        },
+        {
+          "time": 152,
+          "size": 242880,
+          "url": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8766/styles.css",
+          "type": "link",
+          "duration": 4.600000001490116,
+          "transferSize": 21548,
+          "encodedBodySize": 21248,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "type": "img",
+          "duration": 7.699999995529652,
+          "transferSize": 1720331,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "http://127.0.0.1:8766/app.js",
+          "type": "script",
+          "duration": 5.5999999940395355,
+          "transferSize": 9664,
+          "encodedBodySize": 9364,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 5.700000002980232,
+          "transferSize": 59509,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-workshop.png",
+          "type": "img",
+          "duration": 4.5,
+          "transferSize": 2016331,
+          "encodedBodySize": 2016031,
+          "decodedBodySize": 2016031
+        },
+        {
+          "name": "http://127.0.0.1:8766/repos-data.json",
+          "type": "fetch",
+          "duration": 3,
+          "transferSize": 36596,
+          "encodedBodySize": 36296,
+          "decodedBodySize": 36296
+        }
+      ],
+      "kind": "cold-new-context",
+      "iteration": 4,
+      "http_status": 200,
+      "wall_ms": 2651
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 110.40000000596046,
+        "load": 140.80000000447035,
+        "responseStart": 3.600000001490116,
+        "transferSize": 22655,
+        "encodedBodySize": 22355,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 144,
+          "size": 54412,
+          "url": null,
+          "tag": "H1"
+        },
+        {
+          "time": 156,
+          "size": 242880,
+          "url": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8766/styles.css",
+          "type": "link",
+          "duration": 5.800000004470348,
+          "transferSize": 21548,
+          "encodedBodySize": 21248,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 6.799999997019768,
+          "transferSize": 59509,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "type": "img",
+          "duration": 9.699999995529652,
+          "transferSize": 1720331,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "http://127.0.0.1:8766/app.js",
+          "type": "script",
+          "duration": 8.299999997019768,
+          "transferSize": 9664,
+          "encodedBodySize": 9364,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-workshop.png",
+          "type": "img",
+          "duration": 5.799999997019768,
+          "transferSize": 2016331,
+          "encodedBodySize": 2016031,
+          "decodedBodySize": 2016031
+        },
+        {
+          "name": "http://127.0.0.1:8766/repos-data.json",
+          "type": "fetch",
+          "duration": 4.100000001490116,
+          "transferSize": 36596,
+          "encodedBodySize": 36296,
+          "decodedBodySize": 36296
+        }
+      ],
+      "kind": "cold-new-context",
+      "iteration": 5,
+      "http_status": 200,
+      "wall_ms": 2671
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 146.10000000149012,
+        "load": 146.5,
+        "responseStart": 2.7000000029802322,
+        "transferSize": 0,
+        "encodedBodySize": 22355,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 232,
+          "size": 242880,
+          "url": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8766/styles.css",
+          "type": "link",
+          "duration": 1.3999999985098839,
+          "transferSize": 0,
+          "encodedBodySize": 21248,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "http://127.0.0.1:8766/app.js",
+          "type": "script",
+          "duration": 1.5,
+          "transferSize": 0,
+          "encodedBodySize": 9364,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "type": "img",
+          "duration": 4.200000002980232,
+          "transferSize": 0,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 4.700000002980232,
+          "transferSize": 0,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-story.mp4",
+          "type": "video",
+          "duration": 2.2999999970197678,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0
+        },
+        {
+          "name": "http://127.0.0.1:8766/repos-data.json",
+          "type": "fetch",
+          "duration": 0.7000000029802322,
+          "transferSize": 0,
+          "encodedBodySize": 36296,
+          "decodedBodySize": 36296
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-workshop.png",
+          "type": "img",
+          "duration": 4.800000004470348,
+          "transferSize": 0,
+          "encodedBodySize": 2016031,
+          "decodedBodySize": 2016031
+        }
+      ],
+      "kind": "warm-same-context",
+      "iteration": 1,
+      "http_status": 200,
+      "wall_ms": 2698
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 21.299999997019768,
+        "load": 27,
+        "responseStart": 1.8999999985098839,
+        "transferSize": 0,
+        "encodedBodySize": 22355,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 176,
+          "size": 242880,
+          "url": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8766/styles.css",
+          "type": "link",
+          "duration": 0.7999999970197678,
+          "transferSize": 0,
+          "encodedBodySize": 21248,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "http://127.0.0.1:8766/app.js",
+          "type": "script",
+          "duration": 0.7000000029802322,
+          "transferSize": 0,
+          "encodedBodySize": 9364,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "type": "img",
+          "duration": 2.600000001490116,
+          "transferSize": 0,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 3.2000000029802322,
+          "transferSize": 0,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-story.mp4",
+          "type": "video",
+          "duration": 2.399999998509884,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0
+        },
+        {
+          "name": "http://127.0.0.1:8766/repos-data.json",
+          "type": "fetch",
+          "duration": 0.3999999985098839,
+          "transferSize": 0,
+          "encodedBodySize": 36296,
+          "decodedBodySize": 36296
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-workshop.png",
+          "type": "img",
+          "duration": 6.5,
+          "transferSize": 0,
+          "encodedBodySize": 2016031,
+          "decodedBodySize": 2016031
+        }
+      ],
+      "kind": "warm-same-context",
+      "iteration": 2,
+      "http_status": 200,
+      "wall_ms": 2546
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 295.1000000014901,
+        "load": 295.3999999985099,
+        "responseStart": 68,
+        "transferSize": 0,
+        "encodedBodySize": 22355,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 348,
+          "size": 242880,
+          "url": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8766/styles.css",
+          "type": "link",
+          "duration": 6.200000002980232,
+          "transferSize": 300,
+          "encodedBodySize": 21248,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "type": "img",
+          "duration": 1.7999999970197678,
+          "transferSize": 0,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 2.399999998509884,
+          "transferSize": 0,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "http://127.0.0.1:8766/app.js",
+          "type": "script",
+          "duration": 0.7000000029802322,
+          "transferSize": 0,
+          "encodedBodySize": 9364,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-story.mp4",
+          "type": "video",
+          "duration": 1.5,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0
+        },
+        {
+          "name": "http://127.0.0.1:8766/repos-data.json",
+          "type": "fetch",
+          "duration": 0.29999999701976776,
+          "transferSize": 0,
+          "encodedBodySize": 36296,
+          "decodedBodySize": 36296
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-workshop.png",
+          "type": "img",
+          "duration": 1.2000000029802322,
+          "transferSize": 0,
+          "encodedBodySize": 2016031,
+          "decodedBodySize": 2016031
+        }
+      ],
+      "kind": "warm-same-context",
+      "iteration": 3,
+      "http_status": 200,
+      "wall_ms": 2972
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 153.09999999403954,
+        "load": 156.59999999403954,
+        "responseStart": 4.299999997019768,
+        "transferSize": 0,
+        "encodedBodySize": 22355,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 476,
+          "size": 242880,
+          "url": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8766/styles.css",
+          "type": "link",
+          "duration": 1,
+          "transferSize": 0,
+          "encodedBodySize": 21248,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "type": "img",
+          "duration": 3.600000001490116,
+          "transferSize": 0,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 4.4000000059604645,
+          "transferSize": 0,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "http://127.0.0.1:8766/app.js",
+          "type": "script",
+          "duration": 1,
+          "transferSize": 0,
+          "encodedBodySize": 9364,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-story.mp4",
+          "type": "video",
+          "duration": 118.30000000447035,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0
+        },
+        {
+          "name": "http://127.0.0.1:8766/repos-data.json",
+          "type": "fetch",
+          "duration": 0.7999999970197678,
+          "transferSize": 0,
+          "encodedBodySize": 36296,
+          "decodedBodySize": 36296
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-workshop.png",
+          "type": "img",
+          "duration": 4.199999995529652,
+          "transferSize": 0,
+          "encodedBodySize": 2016031,
+          "decodedBodySize": 2016031
+        }
+      ],
+      "kind": "warm-same-context",
+      "iteration": 4,
+      "http_status": 200,
+      "wall_ms": 2950
+    },
+    {
+      "navigation": {
+        "start": 0,
+        "domContentLoaded": 160.70000000298023,
+        "load": 165.5,
+        "responseStart": 11.400000005960464,
+        "transferSize": 0,
+        "encodedBodySize": 22355,
+        "decodedBodySize": 22355
+      },
+      "lcp": [
+        {
+          "time": 292,
+          "size": 242880,
+          "url": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "tag": "IMG"
+        }
+      ],
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8766/styles.css",
+          "type": "link",
+          "duration": 13.200000002980232,
+          "transferSize": 300,
+          "encodedBodySize": 21248,
+          "decodedBodySize": 21248
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-story-poster.jpg",
+          "type": "video",
+          "duration": 4.899999998509884,
+          "transferSize": 0,
+          "encodedBodySize": 59209,
+          "decodedBodySize": 59209
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/experience-hero.png",
+          "type": "img",
+          "duration": 4.199999995529652,
+          "transferSize": 0,
+          "encodedBodySize": 1720031,
+          "decodedBodySize": 1720031
+        },
+        {
+          "name": "http://127.0.0.1:8766/app.js",
+          "type": "script",
+          "duration": 1.2999999970197678,
+          "transferSize": 0,
+          "encodedBodySize": 9364,
+          "decodedBodySize": 9364
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-story.mp4",
+          "type": "video",
+          "duration": 11.900000005960464,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0
+        },
+        {
+          "name": "http://127.0.0.1:8766/repos-data.json",
+          "type": "fetch",
+          "duration": 0.5,
+          "transferSize": 0,
+          "encodedBodySize": 36296,
+          "decodedBodySize": 36296
+        },
+        {
+          "name": "http://127.0.0.1:8766/assets/service-workshop.png",
+          "type": "img",
+          "duration": 2.2999999970197678,
+          "transferSize": 0,
+          "encodedBodySize": 2016031,
+          "decodedBodySize": 2016031
+        }
+      ],
+      "kind": "warm-same-context",
+      "iteration": 5,
+      "http_status": 200,
+      "wall_ms": 2900
+    }
+  ]
+}
